@@ -8,7 +8,7 @@ I'm a Computer Science student interested in artificial intelligence, machine le
 
 ## Technical Skills
 
-- **Languages:** Python, Java, SQL, learning Luau
+- **Languages:** Python, Java, SQL, Luau
 - **Libraries & Frameworks:** PyTorch, Pandas, Matplotlib, React, Pytest
 - **Tools & Technologies:** Git, Docker, MySQL
 - **Environments:** Windows
@@ -43,12 +43,13 @@ I'm a Computer Science student interested in artificial intelligence, machine le
 - Concentration: Artificial Intelligence
 - Expected Graduation: December 2029
 
-## 📚 Currently Learning
+## Currently Learning
 
 - Neural networks and deep learning
 - AI/ML applications and model development
 - Data structures and algorithms
 - Software engineering practices
+- A little bit of Luau
 
 ---
 
