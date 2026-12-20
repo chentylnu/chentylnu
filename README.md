@@ -1,4 +1,4 @@
-## chentylnu
+## Hi, I'm Tylor Chen
 
 <!--
 **chentylnu/chentylnu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
