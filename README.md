@@ -25,7 +25,7 @@ I'm a Computer Science student interested in artificial intelligence, machine le
 - Trained on approximately 4 million chess games from Lichess players rated 2400+, with an additional 25 million games reserved for model evaluation and testing.
 - Long-term goal: Develop a personalized chess learning platform.
 
-**Repository:** [View Project](YOUR_REPOSITORY_LINK)
+**Repository:** [Project still in the works](YOUR_REPOSITORY_LINK)
 
 ### Apex Performance App
 **Tech Stack:**  Python, MySQL, Flask, Streamlit, Docker
