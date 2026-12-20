@@ -20,7 +20,8 @@ I'm a Computer Science student interested in artificial intelligence, machine le
 
 - Developing a neural network that analyzes chess positions and learns patterns from historical chess games.
 - Processing chess games through PGN parsing and FEN position representation.
-- Implementing a feedback-based training system using positions from previously lost games.
+- Based on training data, observes games and identifies strong moves by determining which moves are played by strong players the most often in certain positions.
+- The model scores moves by combining board and move input and inserting into MLP to generate 1 number score per candidate move
 - Long-term goal: Develop a personalized chess learning platform.
 
 **Repository:** [View Project](YOUR_REPOSITORY_LINK)
@@ -28,9 +29,9 @@ I'm a Computer Science student interested in artificial intelligence, machine le
 ### Apex Performance App
 **Tech Stack:**  Python, MySQL, Flask, Streamlit, Docker
 
-- [Brief description of the project's purpose.]
-- [Describe a feature or component you implemented.]
-- [Describe another specific contribution.]
+- Developed an application designed to consolidate competitive professional match data and ranked gameplay statistics into an accessible analytics platform, addressing the difficulty of tracking and comparing professional player performance alongside ranked statistics.
+- Visualized player performance metrics, including eliminations, assists, and damage, alongside positional, temporal, and location-based data to uncover gameplay patterns, strategic tendencies, and differences in player performance.
+- Built and populated a MySQL database containing player and match statistics with realistic sample data modeled after competitive gameplay
 
 **Role:** Contributor
 
