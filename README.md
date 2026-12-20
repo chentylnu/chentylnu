@@ -19,9 +19,10 @@ I'm a Computer Science student interested in artificial intelligence, machine le
 **Tech Stack:** Python, PyTorch
 
 - Developing a neural network that analyzes chess positions and learns patterns from historical chess games.
-- Processing chess games through PGN parsing and FEN position representation.
-- Based on training data, observes games and identifies strong moves by determining which moves are played by strong players the most often in certain positions.
-- The model scores moves by combining board and move input and inserting into MLP to generate 1 number score per candidate move
+- Processes chess games through PGN parsing and FEN position representation.
+- Learns to recognize strong moves by analyzing which moves experienced players consistently choose in similar positions.
+- Evaluates candidate moves by considering both the current board position and the potential move, assigning each move a score based on its predicted strength.
+- Trained on approximately 4 million chess games from Lichess players rated 2400+, with an additional 25 million games reserved for model evaluation and testing.
 - Long-term goal: Develop a personalized chess learning platform.
 
 **Repository:** [View Project](YOUR_REPOSITORY_LINK)
